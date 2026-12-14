@@ -1,0 +1,21 @@
+id,name,iata_code,country
+1,AirFrance,SW,Peru
+2,Lufthansa Allegiant,DL,United Kingdom
+3,British,AA,Norway
+4,Lufthansa Turkish,SW,Spain
+5,JetBlue Alaska Turkish,AA,Mexico
+6,Singapore Turkish,AA,Czech Republic
+7,Emirates Southwest,SW,Germany
+8,AirFrance Turkish,AA,Hungary
+9,United Allegiant,DL,Switzerland
+10,AirFrance Frontier Southwest,DL,Finland
+11,Hawaiian,AA,Japan
+12,Southwest KLM Allegiant,DL,Taiwan
+13,Southwest,AA,United Kingdom
+14,British,UA,Italy
+15,American,AA,Switzerland
+16,Delta United Hawaiian,AA,Spain
+17,Iberia,BA,United States
+18,Delta Emirates JetBlue,DL,United States
+19,Frontier,DL,Germany
+20,Singapore,SW,Philippines

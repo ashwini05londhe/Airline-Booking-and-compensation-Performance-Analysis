@@ -1,0 +1,16 @@
+id,program_name,airline_id,expiration_date,points_balance
+1,FlyingBlue IberiaPlus,11,2028-05-11,24335
+2,JetBlue EmiratesSkywards SingaporeKrisFlyer,6,2026-05-26,67551
+3,LufthansaMiles SkyMiles ClubMiles,6,2029-05-09,54831
+4,FlyingBlue Horizon MileagePlus,16,2029-07-03,64742
+5,LufthansaMiles,8,2030-07-21,75926
+6,TurkishMiles SkyMiles,17,2024-08-19,56610
+7,AirCanada AlaskaMiles,1,2024-09-02,63868
+8,RapidRewards EmiratesSkywards SingaporeKrisFlyer,18,2028-02-14,48041
+9,LufthansaMiles MileagePlus,17,2029-08-06,45892
+10,FlyingBlue,17,2028-01-19,56894
+11,AlaskaMiles JetBlue AirCanada,8,2025-10-11,47885
+12,RapidRewards QatarPrivilege,8,2024-03-22,56879
+13,AlaskaMiles SkyMiles,12,2027-01-03,30203
+14,RapidRewards,12,2025-05-14,43142
+15,LufthansaMiles BritishAvios TrueBlue,9,2030-12-18,65005
